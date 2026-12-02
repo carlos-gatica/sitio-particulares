@@ -262,12 +262,12 @@ a { color: inherit; }
 }
 
 /* --- Banner / carrusel de portada --- */
-.banner { background: var(--azul-oscuro); padding: 0 0 48px; }
+.banner { background: var(--azul-oscuro); padding: 32px 0 48px; }
 .banner__marco {
   position: relative;
-  max-width: 1080px;
+  max-width: 800px;
   margin: 0 auto;
-  aspect-ratio: 16 / 7;
+  aspect-ratio: 21 / 7;
   background: #0E1824;
   overflow: hidden;
   border-radius: var(--radio);
